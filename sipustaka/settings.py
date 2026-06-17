@@ -6,7 +6,7 @@ SECRET_KEY = 'django-insecure-sipustaka-secret-key-ganti-di-production'
 
 DEBUG = False
 
-ALLOWED_HOSTS = ['*']
+ALLOWED_HOSTS = ['nizarazzaid123.pythonanywhere.com']
 
 INSTALLED_APPS = [
     'django.contrib.admin',
